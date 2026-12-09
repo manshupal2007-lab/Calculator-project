@@ -1,4 +1,3 @@
-
 // Get screen element
 const screen = document.getElementById("screen");
 
